@@ -53,14 +53,10 @@ This section offers an example of each type of required file and its contents (p
 ### DC.xml
 ```xml
 <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
-  <dc:title>Further Chronicles of Avonlea</dc:title>
-  <dc:contributor>Lucy Maud Montgomery</dc:contributor>
-  <dc:type>Born Digital</dc:type>
-  <dc:format>electronic</dc:format>
-  <dc:identifier>cwrc:06b99166-711a-4872-88bb-17a4c8525959</dc:identifier>
+  <dc:identifier>[zotero key here?]</dc:identifier>
 </oai_dc:dc>
 ```
 
 ### CWRC.bin
 
-[omitted; this file is processed generically and can be a PDF, plain text, etc.]
+[originally TEI but if not XML, this file is processed generically; can be a PDF, plain text, etc.]
